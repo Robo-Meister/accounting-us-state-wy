@@ -1,0 +1,19 @@
+{
+  "stateCode": "WY",
+  "status": "launch_ready",
+  "thresholdVersion": "acc-us-33-v1",
+  "proofLinks": {
+    "manifest": "apps/accounting-us-state-wy/manifest.json",
+    "stateConfig": "apps/accounting-us-state-wy/config/state.config.json",
+    "todo": "apps/accounting-us-state-wy/TODO.md",
+    "rolloutStatus": "config/robo_connector/accounting_us_rollout_status.v1.json"
+  },
+  "ownership": {
+    "primaryOwnerRole": "State Programs Lead",
+    "escalationRole": "Compliance Ops Lead"
+  },
+  "notes": [
+    "ACC-US-33 threshold evidence packet completed for WY launch-ready handoff.",
+    "Public messaging must continue to retain phased rollout caveats and avoid all-state guarantees."
+  ]
+}

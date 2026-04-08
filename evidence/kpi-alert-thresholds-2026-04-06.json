@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "stateCode": "WY",
+  "effectiveDate": "2026-04-06",
+  "alertThresholds": [
+    {
+      "metric": "wy_annual_report_queue_sla_miss_rate",
+      "window": "7d",
+      "warnAt": 0.03,
+      "criticalAt": 0.05
+    },
+    {
+      "metric": "wy_notice_reconciliation_backlog_age_hours_p95",
+      "window": "24h",
+      "warnAt": 18,
+      "criticalAt": 24
+    },
+    {
+      "metric": "wy_operator_queue_unassigned_items",
+      "window": "1h",
+      "warnAt": 3,
+      "criticalAt": 5
+    }
+  ],
+  "owners": {
+    "primary": "State Programs Lead",
+    "secondary": "Compliance Ops Lead"
+  }
+}

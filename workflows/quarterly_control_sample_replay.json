@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "replayKey": "wy_quarterly_control_sample_replay_v1",
+  "cadence": "quarterly",
+  "sampleSources": [
+    "annual_report_evidence_validator",
+    "operator_review_queue_automations"
+  ],
+  "minimumSampleSize": 30,
+  "passCriteria": [
+    "false_negative_rate_below_2_percent",
+    "no_unreviewed_high_severity_findings"
+  ],
+  "ownerRole": "state_quality_reviewer"
+}

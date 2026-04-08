@@ -1,0 +1,28 @@
+{
+  "channel": "apps",
+  "id": "accounting-us-state-wy",
+  "key": "accounting-us-state-wy",
+  "name": "accounting-us-state-wy",
+  "title": "U.S. Wyoming Accounting",
+  "version": "0.2.0",
+  "type": "module",
+  "entry": "manifest.json",
+  "description": "U.S. state accounting/compliance overlay package for Wyoming.",
+  "tags": [
+    "accounting",
+    "us",
+    "state",
+    "wy"
+  ],
+  "dependencies": [
+    "accounting-us-federal"
+  ],
+  "files": [
+    "manifest.json",
+    "config/state.config.json",
+    "README.md",
+    "TODO.md",
+    "workflows/annual_report_evidence_validator.json",
+    "workflows/operator_review_queue_automations.json"
+  ]
+}

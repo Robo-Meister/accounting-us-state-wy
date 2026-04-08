@@ -1,0 +1,39 @@
+{
+  "packageName": "accounting-us-state-wy",
+  "displayName": "U.S. Wyoming Accounting",
+  "version": "0.2.0",
+  "scope": "state",
+  "countryCode": "US",
+  "stateCode": "WY",
+  "description": "Wyoming starter package for state accounting/compliance overlays.",
+  "dependsOn": [
+    "accounting-us-federal"
+  ],
+  "maturity": "mvp-basic",
+  "templateReference": true,
+  "exports": {
+    "config": "config/state.config.json",
+    "todo": "TODO.md",
+    "launchEvidence": "evidence/launch-threshold.v1.json",
+    "annualReportEvidenceValidator": "workflows/annual_report_evidence_validator.json",
+    "operatorReviewQueueAutomations": "workflows/operator_review_queue_automations.json",
+    "quarterlyControlSampleReplay": "workflows/quarterly_control_sample_replay.json",
+    "federalDependencyChangeWatchlist": "workflows/federal_dependency_change_watchlist.json",
+    "holidayWeekendOperatorCoveragePlan": "evidence/operator_coverage_plan_holiday_weekend_2026-04-07.md"
+  },
+  "storeMetadata": {
+    "storeTitle": "U.S. Wyoming Accounting",
+    "storeSummary": "Wyoming state overlay for annual-report and state nexus workflow extensions.",
+    "jurisdictionScope": "US/state/WY",
+    "subscriptionRelation": "Requires accounting-us federal path and Wyoming state add-on.",
+    "includedCapabilities": [
+      "state_registration_profile",
+      "state_annual_report_support",
+      "state_nexus_hooks"
+    ],
+    "roadmapTodo": [
+      "wyoming external launch readiness bundle"
+    ]
+  },
+  "rolloutStatus": "launch_ready"
+}

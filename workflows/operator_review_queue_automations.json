@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "automationKey": "wy_operator_review_queue_automations_v1",
+  "description": "Automates queue assignment and SLA escalation for Wyoming annual report and notice review items.",
+  "queues": [
+    {
+      "id": "wy_annual_report_review",
+      "ownerRole": "state_ops_reviewer",
+      "targetSla": "1_business_day"
+    },
+    {
+      "id": "wy_notice_reconciliation",
+      "ownerRole": "state_ops_reviewer",
+      "targetSla": "4_business_hours"
+    }
+  ],
+  "automationRules": [
+    "auto_assign_by_entity_type",
+    "escalate_sev1_after_30_minutes",
+    "attach_required_evidence_checklist"
+  ],
+  "auditTrail": "state_queue_audit_log_v1"
+}

@@ -1,0 +1,25 @@
+{
+  "stateProfile": {
+    "stateCode": "WY",
+    "stateName": "Wyoming",
+    "defaultTimezone": "America/Denver"
+  },
+  "stateTaskReminders": {
+    "annualReport": "annual_report_due_april_1_with_60_30_14_7_1_day_reminders",
+    "licenseRenewals": []
+  },
+  "stateComplianceChecklist": [
+    "confirm_entity_status",
+    "collect_state_filing_evidence",
+    "run_annual_report_evidence_validator",
+    "review_state_obligations",
+    "close_operator_review_queue"
+  ],
+  "entityOverlays": {
+    "wyomingSpecific": "placeholder"
+  },
+  "automationArtifacts": {
+    "annualReportEvidenceValidator": "workflows/annual_report_evidence_validator.json",
+    "operatorReviewQueueAutomations": "workflows/operator_review_queue_automations.json"
+  }
+}

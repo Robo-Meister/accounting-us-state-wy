@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "watchlistKey": "wy_federal_dependency_change_watchlist_v1",
+  "trackedDependencies": [
+    "accounting-us-federal/workflows/payment_driven_1099_aggregation_workflow.json",
+    "accounting-us-federal/workflows/year_end_export_hardening_controls.json",
+    "accounting-us-federal/workflows/payroll_tax_integration_boundaries.json"
+  ],
+  "changeSignals": [
+    "schema_version_bump",
+    "required_field_addition",
+    "semantic_rule_change"
+  ],
+  "ownerRole": "state_release_manager"
+}

@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "workflowKey": "wy_annual_report_evidence_validator_v1",
+  "description": "Validates annual report evidence completeness before Wyoming filing handoff.",
+  "requiredEvidence": [
+    "registered_agent_confirmation",
+    "good_standing_snapshot",
+    "filing_fee_payment_receipt"
+  ],
+  "checks": [
+    "entity_status_active",
+    "filing_window_open",
+    "prior_year_closure_confirmed"
+  ],
+  "failMode": "block_handoff",
+  "ownerRole": "state_programs_lead"
+}
